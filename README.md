@@ -1,2 +1,0 @@
-# hackanova-
-Human Capital Exchange
